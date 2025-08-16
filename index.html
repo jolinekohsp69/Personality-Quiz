@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Personality Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Personality Quiz</h1>
+    <p class="subtitle">Answer each question to find your style.</p>
+
+    <form id="quizForm" aria-describedby="errorBox">
+      <!-- Q1 -->
+      <fieldset class="question">
+        <legend>1) How do you prefer to work on a new project?</legend>
+        <label>
+          <input type="radio" name="q1" value="creator" />
+          I jump in and experiment with ideas.
+        </label>
+        <label>
+          <input type="radio" name="q1" value="analyst" />
+          I research and plan first.
+        </label>
+        <label>
+          <input type="radio" name="q1" value="organizer" />
+          I make a checklist and set deadlines.
+        </label>
+      </fieldset>
+
+      <!-- Q2 -->
+      <fieldset class="question">
+        <legend>2) Your ideal weekend is…</legend>
+        <label>
+          <input type="radio" name="q2" value="organizer" />
+          Decluttering, errands, getting life sorted.
+        </label>
+        <label>
+          <input type="radio" name="q2" value="creator" />
+          Making art, videos, or music.
+        </label>
+        <label>
+          <input type="radio" name="q2" value="analyst" />
+          Deep-diving a topic or learning something new.
+        </label>
+      </fieldset>
+
+      <!-- Q3 -->
+      <fieldset class="question">
+        <legend>3) In a group task, people rely on you to…</legend>
+        <label>
+          <input type="radio" name="q3" value="analyst" />
+          Solve tricky problems.
+        </label>
+        <label>
+          <input type="radio" name="q3" value="organizer" />
+          Keep everyone on track.
+        </label>
+        <label>
+          <input type="radio" name="q3" value="creator" />
+          Bring fresh, bold ideas.
+        </label>
+      </fieldset>
+
+      <!-- Q4 -->
+      <fieldset class="question">
+        <legend>4) What do you do when something breaks?</legend>
+        <label>
+          <input type="radio" name="q4" value="analyst" />
+          Diagnose the root cause step-by-step.
+        </label>
+        <label>
+          <input type="radio" name="q4" value="creator" />
+          Try unconventional fixes until something clicks.
+        </label>
+        <label>
+          <input type="radio" name="q4" value="organizer" />
+          File a ticket, assign owners, track progress.
+        </label>
+      </fieldset>
+
+      <!-- Q5 -->
+      <fieldset class="question">
+        <legend>5) Pick a motto:</legend>
+        <label>
+          <input type="radio" name="q5" value="creator" />
+          “Create first, refine later.”
+        </label>
+        <label>
+          <input type="radio" name="q5" value="organizer" />
+          “Plan the work, work the plan.”
+        </label>
+        <label>
+          <input type="radio" name="q5" value="analyst" />
+          “Data over drama.”
+        </label>
+      </fieldset>
+
+      <div id="errorBox" class="error" role="alert" aria-live="polite"></div>
+
+      <div class="actions">
+        <button type="submit" class="btn">See my result</button>
+        <button type="button" id="resetBtn" class="btn btn-secondary">Reset</button>
+      </div>
+    </form>
+
+    <section id="result" class="result hidden" tabindex="-1" aria-live="polite">
+      <h2 id="resultTitle"></h2>
+      <p id="resultDesc"></p>
+      <button id="retryBtn" class="btn">Try again</button>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
